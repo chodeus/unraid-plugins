@@ -7,12 +7,10 @@
 <Category>Tools:System</Category>
 <Name>Auto Update NG</Name>
 <Description>
-Auto Update NG updates your Docker containers and plugins on a schedule, with its own schedule for each: all of them, or only the ones you choose. Written from scratch, inspired by Squid's CA Auto Update Applications.
-Containers: every image is pulled first, then one container is updated at a time, so each is down only for its own update. It decides by Docker's image IDs, so a stuck update flag restarts nothing, and containers on a VPN container's network are rebuilt on it after its update. It never updates a container that Unraid did not make.
-Plugins: each new version waits the days you set, counted from its release date. The Unraid OS is never updated.
-Each row shows what Unraid's own Docker and Plugins pages show, and apply update runs Unraid's own update of that one container or plugin now. One notification per run, problems first, and a Log tab. Your own scripts can run before and after container updates.
-Note!: while CA Auto Update Applications is installed, Auto Update NG is paused and updates nothing. Open its settings page once to copy your settings over, then uninstall CA Auto Update Applications.
-Getting Started: after installing, open Settings -&gt; User Utilities -&gt; Auto Update NG.
+Updates your Docker containers and plugins on a schedule. Written from scratch, inspired by Squid's CA Auto Update Applications.
+Every image is pulled first, then one container is updated at a time, so each is down only for its own update. New plugin versions wait the days you set.
+Note!: while CA Auto Update Applications is installed, Auto Update NG is paused. Open its settings page once to copy your settings over, then uninstall CA Auto Update Applications.
+Getting Started: Settings -&gt; User Utilities -&gt; Auto Update NG.
 </Description>
 <MinVer>7.0.0</MinVer>
 <Date>2026-12-15</Date>
