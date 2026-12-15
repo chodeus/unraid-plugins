@@ -7,10 +7,8 @@
 <Category>Tools:System</Category>
 <Name>Auto Update NG</Name>
 <Description>
-Updates your Docker containers and plugins on a schedule. Written from scratch, inspired by Squid's CA Auto Update Applications.
-Every image is pulled first, then one container is updated at a time, so each is down only for its own update. New plugin versions wait the days you set.
-Note!: while CA Auto Update Applications is installed, Auto Update NG is paused. Open its settings page once to copy your settings over, then uninstall CA Auto Update Applications.
-Getting Started: Settings -&gt; User Utilities -&gt; Auto Update NG.
+Updates your Docker containers and plugins on a schedule, one container at a time. Written from scratch, inspired by Squid's CA Auto Update Applications.
+Note!: paused while CA Auto Update Applications is installed. Open Settings -&gt; User Utilities -&gt; Auto Update NG once to copy your settings over, then uninstall it.
 </Description>
 <MinVer>7.0.0</MinVer>
 <Date>2026-12-15</Date>
