@@ -8,7 +8,7 @@
 <Name>Auto Update NG</Name>
 <Description>
 Updates your Docker containers and plugins on a schedule, one container at a time. Written from scratch, inspired by Squid's CA Auto Update Applications.
-Note!: paused while CA Auto Update Applications is installed. Open Settings -&gt; User Utilities -&gt; Auto Update NG once to copy your settings over, then uninstall it.
+Note!: paused while CA Auto Update Applications is installed. Open Settings -&gt; User Utilities -&gt; Auto Update NG and choose Import settings to copy your settings over, then uninstall it.
 </Description>
 <MinVer>7.0.0</MinVer>
 <Date>2026-12-15</Date>
