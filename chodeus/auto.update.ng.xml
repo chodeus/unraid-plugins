@@ -12,7 +12,7 @@ Note!: paused while CA Auto Update Applications is installed. Open Settings -&gt
 </Description>
 <MinVer>7.0.0</MinVer>
 <Date>2026-12-15</Date>
-<Support>https://github.com/chodeus/auto.update.ng/issues</Support>
+<Support>https://forums.unraid.net/topic/201635-plugin-auto-update-ng/</Support>
 <Project>https://github.com/chodeus/auto.update.ng</Project>
 <Icon>https://raw.githubusercontent.com/chodeus/auto.update.ng/main/src/auto.update.ng/usr/local/emhttp/plugins/auto.update.ng/images/auto.update.ng.png</Icon>
 <IconFA>cloud-download</IconFA>
