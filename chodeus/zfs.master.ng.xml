@@ -8,7 +8,8 @@
 <Description>
 ZFS Master NG shows your ZFS pools, datasets and snapshots on the Main tab and lets you manage them there. It carries on IkerSaint's ZFS Master and dlang123's Unraid 7.3 port, installs over ZFS Master and keeps your settings.
 Create, rename, promote, destroy and edit datasets; take, roll back, clone, hold and delete snapshots; browse a snapshot's files or see what changed since it in Snapshots Admin.
-Replicate datasets to another pool or ZFS Master NG server, once or on a schedule, keeping only the newest snapshots if you like. Lock and unlock encrypted datasets, and rewrite files so new compression settings apply (Unraid 7.3+).
+In Snapshots Admin, preview a snapshot as a writable copy, or switch a dataset back to it.
+Snapshot and replicate datasets on a schedule: to another pool, a ZFS Master NG server or any ZFS server over SSH, or as plain files in a folder, here or on another Linux server. Lock and unlock encrypted datasets, and rewrite files so new compression settings apply (Unraid 7.3+).
 Optional alerts for pool health problems and stale snapshots. Diagnostics makes one zip for bug reports, with dataset names replaced by tokens.
 Note!: Renaming, editing, destroying and deleting folders need Destructive Mode in the plugin settings. Destroy, rollback and snapshot deletes show what they will remove first.
 Getting Started: after installing, your pools appear on the Main tab. Settings are under Settings -&gt; ZFS Master NG.
