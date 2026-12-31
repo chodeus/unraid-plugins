@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Containers>
+<Plugin>True</Plugin>
+<PluginURL>https://raw.githubusercontent.com/chodeus/Parity-Check-Tuning-NG/main/parity.check.tuning.plg</PluginURL>
+<PluginAuthor>chodeus and Dave Walker (itimpi)</PluginAuthor>
+<Beta>False</Beta>
+<Category>Tools:System</Category>
+<Name>Parity Check Tuning NG</Name>
+<Description>
+Runs parity checks, rebuilds and disk clears in parts, at the hours you choose. It can pause them for hot disks, mover and appdata backups, and continue them after a restart.
+It carries on Dave Walker's (itimpi) Parity Check Tuning, installs over it and keeps your settings.
+NG adds: one notification when a check finishes, with the time and average speed of the whole check; the reason and the errors so far in each pause and resume notification; heat limits that follow Unraid's Fahrenheit and SSD settings; increments that take weekly schedules and two parity disks into account; and a settings page that checks your times against Unraid's schedule.
+Note!: if you have the original, install this over it. Uninstalling the original first deletes its settings.
+Getting Started: after installing, open Settings -&gt; Scheduler -&gt; Parity Check Tuning NG.
+</Description>
+<MinVer>6.9.2</MinVer>
+<Date>2026-12-31</Date>
+<Support>https://github.com/chodeus/Parity-Check-Tuning-NG/issues/new/choose</Support>
+<Project>https://github.com/chodeus/Parity-Check-Tuning-NG</Project>
+<IconFA>wrench</IconFA>
+</Containers>
