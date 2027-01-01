@@ -2,7 +2,7 @@
 <Containers>
 <Plugin>True</Plugin>
 <PluginURL>https://raw.githubusercontent.com/chodeus/Parity-Check-Tuning-NG/main/parity.check.tuning.plg</PluginURL>
-<PluginAuthor>chodeus and Dave Walker (itimpi)</PluginAuthor>
+<PluginAuthor>chodeus</PluginAuthor>
 <Beta>False</Beta>
 <Category>Tools:System</Category>
 <Name>Parity Check Tuning NG</Name>
